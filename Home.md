@@ -63,13 +63,15 @@
 ## Математика
 `//p[ position() = floor(last() div 2 + 0.5) or position() = ceiling(last() div 2 + 0.5) ]`
 `//tr[position() mod 2 = 0]`
-`position()  # `
-`div         # деление`
-`mod         # остаток от деления`
-`ceiling()   # минимальное целое`
-`floor()     # максимальное целое`
-`round()`
-`sum()`
+```
+position()  # 
+div         # деление
+mod         # остаток от деления
+ceiling()   # минимальное целое
+floor()     # максимальное целое
+round()
+sum()
+```
 
 ## Группирование
 `(table/tbody/tr)[last()]  # последняя строка <tr> из всех таблиц`
